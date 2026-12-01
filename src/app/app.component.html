@@ -1,0 +1,48 @@
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="progress" aria-hidden="true" [style.transform]="'scaleX(' + progreso() + ')'"></div>
+<header class="nav">
+  <a class="brand" href="#inicio" aria-label="Cumple Años Señor Jesucristo, inicio"><img src="img/logo-blanco.webp" alt="Cumple Años Señor Jesucristo"></a>
+  <button type="button" class="menu-btn" (click)="menu.set(!menu())" [attr.aria-expanded]="menu()" aria-controls="menu-principal">
+    <span aria-hidden="true">{{ menu() ? '✕' : '☰' }}</span> Menú
+  </button>
+  <nav id="menu-principal" aria-label="Principal" [class.open]="menu()">
+    @for (l of links; track l.id) {<a (click)="menu.set(false)" [href]="'#' + l.id" [class.on]="activo() === l.id" [attr.aria-current]="activo() === l.id ? 'location' : null">{{ l.t }}</a>}
+  </nav>
+  <a class="cta" href="#cuando">8 dic · Pasto<span class="sr">: ver fecha, horarios y mapa</span></a>
+</header>
+
+<main id="contenido">
+  <section id="inicio" class="hero" aria-label="Inicio">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Hagamos lugar para alguien más</p>
+        <h1><img class="title" src="img/titulo.webp" alt="La Fiesta de Todos"></h1>
+        <p class="sub">Celebremos juntos el cumpleaños del Señor Jesucristo.</p>
+        <p class="date-badge"><b>{{ E.fiesta.fechaCorta }}</b><span>{{ horas }} · {{ E.fiesta.lugar }}, Pasto</span></p>
+        <a class="btn" href="#cuando">Ver fecha y mapa</a>
+      </div>
+      <div class="hero-art"><img class="art" [style.transform]="parallax()" src="img/ilustracion.webp" alt="Ilustración de familias colombianas celebrando juntas: una madre con su bebé, un coro, una chiva y ramas de café"></div>
+    </div>
+    <a class="cue" href="#trata"><span>Baja<span class="sr"> a ¿De qué trata?</span></span><i aria-hidden="true"></i></a>
+  </section>
+
+  <app-trata />
+  <app-lugar />
+  <app-invitar />
+  <app-recuerdos />
+  <app-cuando />
+  <app-sedes />
+</main>
+
+<footer>
+  <img src="img/logo-blanco.webp" alt="Cumple Años Señor Jesucristo" loading="lazy">
+  <p><a [href]="E.instagram" target="_blank" rel="noopener">Instagram &#64;soyict<span class="sr"> (se abre en otra pestaña)</span></a> · <a [href]="E.facebook" target="_blank" rel="noopener">Facebook<span class="sr"> (se abre en otra pestaña)</span></a> · <a href="#sedes">Sedes</a> · <a href="#inicio">Volver arriba ↑</a></p>
+  <p class="small">Soy ICT · Cumpleaños del Señor Jesucristo 2026</p>
+  <p class="credit">Realizado por
+    @if (E.credito.linkedin) {
+      <a [href]="E.credito.linkedin" target="_blank" rel="noopener author">{{ E.credito.nombre }} <span class="in" aria-hidden="true">in</span><span class="sr"> en LinkedIn (se abre en otra pestaña)</span></a>
+    } @else {
+      <b>{{ E.credito.nombre }}</b>
+    }
+  </p>
+</footer>

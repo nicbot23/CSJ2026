@@ -1,0 +1,12 @@
+# Render Blueprint: servicio web gratis con Docker + Nginx.
+# Cada push a la rama master vuelve a desplegar automáticamente.
+services:
+  - type: web
+    name: fiesta-de-todos
+    runtime: docker
+    plan: free
+    branch: master
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
