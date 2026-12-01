@@ -1,4 +1,4 @@
-/** Sedes en Pasto (transcritas del volante). Para editar: cambia nombre, dirección o teléfonos. */
+/** Sedes en Pasto (fuente: volante de sedes). Para editar: cambia nombre, dirección o teléfonos. */
 export interface Sede { nombre: string; direccion: string; telefonos: string[]; }
 export interface Division { nombre: string; sedes: Sede[]; }
 

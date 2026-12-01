@@ -16,13 +16,13 @@ server {
     gzip_min_length 1024;
 
     # Archivos con hash de Angular: caché larga
-    location ~* \.(?:js|css)$ { expires 1y; add_header Cache-Control "public, immutable"; access_log off; }
+    location ~* \.(?:js|css)$ { expires 1y; add_header Cache-Control "public, immutable"; add_header X-Content-Type-Options "nosniff" always; add_header Referrer-Policy "strict-origin-when-cross-origin" always; access_log off; }
     # Imágenes y videos
-    location ~* \.(?:webp|png|jpg|jpeg|svg|ico|mp4)$ { expires 7d; add_header Cache-Control "public"; access_log off; }
+    location ~* \.(?:webp|png|jpg|jpeg|svg|ico|mp4)$ { expires 7d; add_header Cache-Control "public"; add_header X-Content-Type-Options "nosniff" always; add_header Referrer-Policy "strict-origin-when-cross-origin" always; access_log off; }
 
     # Subtítulos de los videos
-    location ~* \.vtt$ { default_type text/vtt; expires 7d; }
+    location ~* \.vtt$ { default_type text/vtt; expires 7d; add_header X-Content-Type-Options "nosniff" always; add_header Referrer-Policy "strict-origin-when-cross-origin" always; }
 
-    location = /index.html { add_header Cache-Control "no-cache"; }
+    location = /index.html { add_header Cache-Control "no-cache"; add_header X-Content-Type-Options "nosniff" always; add_header Referrer-Policy "strict-origin-when-cross-origin" always; }
     location / { try_files $uri $uri/ /index.html; }
 }

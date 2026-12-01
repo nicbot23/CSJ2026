@@ -5,10 +5,11 @@ import { InvitarComponent, LugarComponent, TrataComponent } from './sections/sce
 import { RecuerdosComponent } from './sections/recuerdos.component';
 import { CuandoComponent } from './sections/cuando.component';
 import { SedesComponent } from './sections/sedes.component';
+import { IconComponent } from './icon.component';
 
 @Component({
   selector: 'app-root',
-  imports: [TrataComponent, LugarComponent, InvitarComponent, RecuerdosComponent, CuandoComponent, SedesComponent],
+  imports: [TrataComponent, LugarComponent, InvitarComponent, RecuerdosComponent, CuandoComponent, SedesComponent, IconComponent],
   templateUrl: './app.component.html',
 })
 export class AppComponent {

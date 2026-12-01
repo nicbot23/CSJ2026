@@ -1,4 +1,4 @@
-import { Component, HostListener, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { SEDES, Sede } from '../data/sedes';
 
 @Component({
@@ -31,25 +31,12 @@ import { SEDES, Sede } from '../data/sedes';
           </div>
         }
       </div>
-      <figure class="volante">
-        <button type="button" class="zoom" (click)="ver.set(true)" aria-label="Ampliar el volante de sedes">
-          <img src="img/sedes.webp" alt="Volante con la lista de sedes en Pasto por división" loading="lazy">
-        </button>
-        <figcaption>Toca para ampliar el volante</figcaption>
-      </figure>
     </div>
   </div>
-</section>
-@if (ver()) {
-  <div class="lb" (click)="ver.set(false)" role="dialog" aria-modal="true" aria-label="Volante de sedes">
-    <button type="button" aria-label="Cerrar">×</button><img src="img/sedes.webp" alt="Volante con la lista de sedes en Pasto">
-  </div>
-}`,
+</section>`,
 })
 export class SedesComponent {
   divisiones = SEDES;
-  ver = signal(false);
-  @HostListener('document:keydown.escape') cerrar() { this.ver.set(false); }
   fmt(t: string) { return t.replace(/(\d{3})(\d{3})(\d{4})/, '$1 $2 $3'); }
   mapa(s: Sede) {
     return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${s.direccion}, ${s.nombre}, Pasto, Nariño`);

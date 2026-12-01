@@ -36,11 +36,17 @@
 
 <footer>
   <img src="img/logo-blanco.webp" alt="Cumple Años Señor Jesucristo" loading="lazy">
-  <p><a [href]="E.instagram" target="_blank" rel="noopener">Instagram &#64;soyict<span class="sr"> (se abre en otra pestaña)</span></a> · <a [href]="E.facebook" target="_blank" rel="noopener">Facebook<span class="sr"> (se abre en otra pestaña)</span></a> · <a href="#sedes">Sedes</a> · <a href="#inicio">Volver arriba ↑</a></p>
+  <p class="follow">Síguenos y comparte la fiesta</p>
+  <ul class="social">
+    <li><a [href]="E.instagram" target="_blank" rel="noopener"><app-icon name="instagram" /><span>&#64;soyict</span><span class="sr"> en Instagram (se abre en otra pestaña)</span></a></li>
+    <li><a [href]="E.facebook" target="_blank" rel="noopener"><app-icon name="facebook" /><span>SoyICT</span><span class="sr"> en Facebook (se abre en otra pestaña)</span></a></li>
+  </ul>
+  <p class="foot-links"><a href="#cuando">Cuándo y dónde</a> · <a href="#sedes">Sedes</a> · <a href="#inicio">Volver arriba ↑</a></p>
   <p class="small">Soy ICT · Cumpleaños del Señor Jesucristo 2026</p>
-  <p class="credit">Realizado por
+  <p class="credit">
+    <span>Realizado por</span>
     @if (E.credito.linkedin) {
-      <a [href]="E.credito.linkedin" target="_blank" rel="noopener author">{{ E.credito.nombre }} <span class="in" aria-hidden="true">in</span><span class="sr"> en LinkedIn (se abre en otra pestaña)</span></a>
+      <a [href]="E.credito.linkedin" target="_blank" rel="noopener author"><app-icon name="linkedin" /><span>{{ E.credito.nombre }}</span><span class="sr"> en LinkedIn (se abre en otra pestaña)</span></a>
     } @else {
       <b>{{ E.credito.nombre }}</b>
     }

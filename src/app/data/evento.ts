@@ -21,12 +21,12 @@ export const EVENTO = {
   mapa: 'https://www.google.com/maps/dir/?api=1&destination=1.2162926,-77.289465',
   waze: 'https://waze.com/ul?ll=1.2162926,-77.289465&navigate=yes',
   /** Enlace del botón "Confirmo mi asistencia" (formulario, WhatsApp, etc.) */
-  asistencia: 'https://www.instagram.com/soyict/',
+  asistencia: 'https://docs.google.com/forms/d/e/1FAIpQLSe6jyDhsRoHk6M-WCG3O9rwlV4jG4KW1rH2zjC7y3MIKjSjzQ/viewform?usp=send_form',
   /** Enlace del Live, si habrá transmisión */
   transmision: '',
   instagram: 'https://www.instagram.com/soyict/',
   facebook: 'https://www.facebook.com/soyict/',
   /** Crédito al final de la página. linkedin debe ser el perfil: https://www.linkedin.com/in/TU-USUARIO/ */
-  credito: { nombre: 'Nicolas Ibarra', linkedin: '' },
+  credito: { nombre: 'Nicolas Ibarra', linkedin: 'https://www.linkedin.com/in/nicolas-ibarra-ingsis/' },
   hashtags: ['#SoyICT', '#CumpleañosJesucristo', '#LaFiestaDeTodos', '#CumpleañosJesucristo2026'],
 };
