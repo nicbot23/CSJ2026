@@ -24,7 +24,7 @@ export const EVENTO = {
   asistencia: 'https://docs.google.com/forms/d/e/1FAIpQLSe6jyDhsRoHk6M-WCG3O9rwlV4jG4KW1rH2zjC7y3MIKjSjzQ/viewform?usp=send_form',
   /** Enlace del Live, si habrá transmisión */
   transmision: '',
-  instagram: 'https://www.instagram.com/soyict/',
+  instagram: 'https://www.instagram.com/soy_ict/?hl=es',
   facebook: 'https://www.facebook.com/soyict/',
   /** Crédito al final de la página. linkedin debe ser el perfil: https://www.linkedin.com/in/TU-USUARIO/ */
   credito: { nombre: 'Nicolas Ibarra', linkedin: 'https://www.linkedin.com/in/nicolas-ibarra-ingsis/' },

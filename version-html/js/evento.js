@@ -17,7 +17,7 @@ window.EVENTO={
   waze:"https://waze.com/ul?ll=1.2162926,-77.289465&navigate=yes",
   asistencia:"https://www.instagram.com/soyict/", /* enlace del botón "Confirmo mi asistencia" (formulario, WhatsApp, etc.) */
   transmision:"",   /* enlace del Live, si habrá transmisión */
-  instagram:"https://www.instagram.com/soyict/",
+  instagram:"https://www.instagram.com/soy_ict/?hl=es",
   facebook:"https://www.facebook.com/soyict/",
   hashtags:["#SoyICT","#CumpleañosJesucristo","#LaFiestaDeTodos","#CumpleañosJesucristo2026"]
 };
