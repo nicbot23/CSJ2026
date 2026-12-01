@@ -22,7 +22,7 @@ const ms = (f: Funcion) => new Date(f.inicio + ':00-05:00').getTime();
     <div class="nights">
       <article><p class="say">7 de diciembre</p><h3>Noche de Velitas</h3><p>Encendemos la luz en cada hogar. Un altar de fe, perdón y reconciliación en familia.</p>
         <dl><div><dt>Fecha</dt><dd>{{ E.velitas.fecha }}</dd></div><div><dt>Lugar</dt><dd>{{ E.velitas.lugar }}</dd></div></dl></article>
-      <article class="main"><p class="say">8 de diciembre · Dos funciones</p><h3>La Gran Fiesta de Cumpleaños</h3><p>Cantamos juntos el “Feliz Cumpleaños” al Señor Jesucristo. Música, obra de teatro, danzas y las 7 vueltas de victoria. Elige la función que mejor te quede.</p>
+      <article class="main"><p class="say">8 de diciembre · Dos funciones</p><h3>La Gran Fiesta de Cumpleaños</h3><p>Cantamos juntos el “Feliz Cumpleaños” al Señor Jesucristo. Música, obra de teatro, danzas y las 7 vueltas de victoria. !Elige la función que mejor se adapte a ti!.</p>
         <dl><div class="full"><dt>Fecha</dt><dd>{{ F.fecha }}</dd></div>
           <div class="full"><dt>Lugar</dt><dd>{{ F.lugar }}<small>{{ F.direccion }}</small></dd></div></dl>
         <ul class="funciones" aria-label="Horarios">
